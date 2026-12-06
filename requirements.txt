@@ -1,0 +1,16 @@
+# Lambda inference dependencies (Python 3.11 base image)
+# IMPORTANT: scikit-learn / numpy / pandas / scipy / joblib must match the
+# versions used to TRAIN ids_pipeline.joblib. Replace these pins with the
+# output of:  pip freeze | grep -i -E "scikit-learn|numpy|pandas|scipy|joblib"
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.3
+scikit-learn==1.4.2
+joblib==1.4.2
+
+# If the pipeline uses one of these, uncomment and pin to the training version:
+# xgboost==2.1.1
+# lightgbm==4.5.0
+
+# Not needed on Lambda (remove if present from the old EC2 setup):
+# fastapi, uvicorn, pydantic, requests
